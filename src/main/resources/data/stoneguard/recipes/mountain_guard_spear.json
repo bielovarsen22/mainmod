@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" ED", " SE", "G  "],
+  "key": {
+    "D": { "item": "minecraft:diamond_block" },
+    "E": { "item": "minecraft:emerald" },
+    "S": { "item": "minecraft:netherite_ingot" },
+    "G": { "item": "minecraft:gold_ingot" }
+  },
+  "result": { "item": "stoneguard:mountain_guard_spear" }
+}

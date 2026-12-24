@@ -1,0 +1,4 @@
+{
+  "attributes": { "two_hand": { "armor_negation": 10.0, "impact": 2.4, "max_strikes": 3 } },
+  "type": "stoneguard:guard_spear"
+}
